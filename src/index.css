@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{background:#0E0E12;color:#F5F5F7;font-family:'Vazirmatn Variable',system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.box-in{transform-box:fill-box;transform-origin:center;animation:pop .35s ease-out}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media(prefers-reduced-motion:reduce){.box-in{animation:none}}
