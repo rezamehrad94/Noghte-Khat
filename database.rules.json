@@ -1,7 +1,0 @@
-{"rules":{"rooms":{"$room":{
-".read":"auth != null",
-".write":"auth != null && (!data.exists() || data.child('players/0/id').val() === auth.uid || data.child('players/1/id').val() === auth.uid || (!data.child('players/1').exists() && newData.child('players/1/id').val() === auth.uid))",
-".validate":"newData.hasChildren(['players','boardSize','status','createdAt'])",
-"boardSize":{".validate":"newData.val() === 4 || newData.val() === 5 || newData.val() === 6 || newData.val() === 8 || newData.val() === 10"},
-"status":{".validate":"newData.val() === 'waiting' || newData.val() === 'playing' || newData.val() === 'finished'"}
-}}}}
